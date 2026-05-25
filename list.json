@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://stream.mux.com/7aSDbfpfYyo7ry902P9KWCGCbsYezEOTcweWVgfUlQj8.m3u8?redundant_streams=true",
+    "path": "./extra02",
+    "name": "API"
+  },
+  {
+    "url": "https://stream.mux.com/80202ZCsffxLQKwbfRRNEiawDgoLs7Ik4jnkZEHds38v4.m3u8?redundant_streams=true",
+    "path": "./extra02",
+    "name": "AI_LLM_1"
+  },
+  {
+    "url": "https://stream.mux.com/D28AdYygmfwMUi6C8epRi00S1OU1i6XAW5q3vrmrYzYk.m3u8?redundant_streams=true",
+    "path": "./extra03",
+    "name": "SYSTEM_DESIGN"
+  },
+  {
+    "url": "https://stream.mux.com/n1Pjze01Ds01lxAv5j5wOnnh7WKXIFZTq02c6TVOAGNf01Q.m3u8?redundant_streams=true",
+    "path": "./extra02",
+    "name": "Working_with_Engineering_Teams"
+  }
+]
